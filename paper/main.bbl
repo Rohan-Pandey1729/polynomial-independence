@@ -1,0 +1,53 @@
+\begin{thebibliography}{10}
+
+\bibitem{besharati2010independence}
+Nazli Besharati, Javad~B. Ebrahimi, and Azin Azadi.
+\newblock Independence number of generalized {P}etersen graphs.
+\newblock {\em Ars Combinatoria}, 124:239--255, 2017.
+
+\bibitem{brown2007roots}
+Jason~I. Brown, Cameron~A. Hickman, and Richard~J. Nowakowski.
+\newblock On the location of roots of independence polynomials.
+\newblock {\em Journal of Algebraic Combinatorics}, 19(3):273--282, 2004.
+
+\bibitem{calkin2003counting}
+Neil~J. Calkin and Herbert~S. Wilf.
+\newblock The number of independent sets in a grid graph.
+\newblock {\em SIAM Journal on Discrete Mathematics}, 11(1):54--60, 1998.
+
+\bibitem{chudnovsky2007roots}
+Maria Chudnovsky and Paul Seymour.
+\newblock The roots of the independence polynomial of a clawfree graph.
+\newblock {\em Journal of Combinatorial Theory, Series B}, 97(3):350--357, 2007.
+
+\bibitem{fox2012independence}
+Joseph Fox, Ralucca Gera, and Pantelimon St{\u{a}}nic{\u{a}}.
+\newblock The independence number for the generalized {P}etersen graphs.
+\newblock {\em Ars Combinatoria}, 103:439--451, 2012.
+
+\bibitem{gutman1983independence}
+Ivan Gutman and Frank Harary.
+\newblock Generalizations of the matching polynomial.
+\newblock {\em Utilitas Mathematica}, 24:97--106, 1983.
+
+\bibitem{heilmann1972theory}
+Ole~J. Heilmann and Elliott~H. Lieb.
+\newblock Theory of monomer-dimer systems.
+\newblock {\em Communications in Mathematical Physics}, 25(3):190--232, 1972.
+
+\bibitem{scott2005repulsive}
+Alexander~D. Scott and Alan~D. Sokal.
+\newblock The repulsive lattice gas, the independent-set polynomial, and the {L}ov{\'a}sz local lemma.
+\newblock {\em Journal of Statistical Physics}, 118(5-6):1151--1261, 2005.
+
+\bibitem{stanley1989log}
+Richard~P. Stanley.
+\newblock Log-concave and unimodal sequences in algebra, combinatorics, and geometry.
+\newblock In {\em Annals of the New York Academy of Sciences}, volume 576, pages 500--535. Wiley, 1989.
+
+\bibitem{watkins1969theorem}
+Mark~E. Watkins.
+\newblock A theorem on {T}ait colorings with an application to the generalized {P}etersen graphs.
+\newblock {\em Journal of Combinatorial Theory}, 6(2):152--164, 1969.
+
+\end{thebibliography}
