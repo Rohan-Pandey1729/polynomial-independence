@@ -33,6 +33,18 @@ This repository explores independence polynomials for generalized Petersen graph
 - **Step 4**: For k=2, confirms α=floor(4n/5), provides totals, ratios, and log-concavity; generates and saves root plots at plots/roots_plot.png.
 - **Step 5**: Extends checks to k=3 and broader k; verifies log-concavity across tested ranges; derives coefficient-of-x^2 formula 2n(n−2); compares GP(n,2) and GP(n,3) polynomials.
 
+## Exact real-rootedness check for k = 2
+
+For the standard family $n \ge 5$, the independence polynomial of $GP(n,2)$ is real-rooted exactly for $n \in \{5,6,7,8,12,13\}$. Thus the least threshold in Conjecture 4.1 of the [revised manuscript](paper/main.pdf) is $N(2)=14$. Its Table 1 already lists the six exceptions for the sizes tested through $n=30$. [Mingyu Yang, *Real-rooted independence polynomials of the generalized Petersen graphs GP(n,2)*, v1.1, §§2–4 (proof)](https://petrial-and-cycle-snakes.light-heron-3721.chatgpt.site/petersen/revised/note.pdf)
+
+Run the integer-arithmetic checker from the repository root with Python's standard library:
+
+```bash
+python3 new/verify_k2_real_rootedness.py
+```
+
+The script checks the transfer determinant, reconstructs the polynomials directly from graph edges for $5 \le n \le 14$, and tests all cases through $n=116$. For larger sizes the proof gives a polynomial degree bound in each of five residue classes modulo 5. The checker verifies that all forward differences needed for each determinant certificate are negative. Newton's forward formula then gives a negative determinant along the whole progression, ruling out real-rootedness there.
+
 ## Notes and Next Steps
 - Brute-force enumeration is the bottleneck; replacing with dynamic programming over graph structure or transfer-matrix methods would scale to larger n.
 - Roots beyond current ranges could be profiled for potential real-rootedness thresholds or bounds on imaginary parts.
